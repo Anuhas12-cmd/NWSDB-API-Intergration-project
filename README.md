@@ -1,4 +1,4 @@
-# SOC | Water billing and payments
+# Water billing and payments
 
 A C# coursework project that connects water billing, customer payments and a retail payment counter. The repository contains four applications.
 
